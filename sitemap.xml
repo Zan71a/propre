@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+    <url><loc>http://localhost/web1/</loc></url>
+    <url><loc>http://localhost/web1/properties.php</loc></url>
+    <url><loc>http://localhost/web1/agents.php</loc></url>
+    <url><loc>http://localhost/web1/about.php</loc></url>
+    <url><loc>http://localhost/web1/contact.php</loc></url>
+</urlset>
